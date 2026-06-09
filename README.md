@@ -1,3 +1,3 @@
 # repo1st
 test repo
-Author - Atharva Raorane
+Author - Atharva Raorane (CEO)
